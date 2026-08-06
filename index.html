@@ -1,868 +1,1167 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Fran Rebollo | Portfolio</title>
 
-    <link rel="icon" href="favicon-web.png" type="image/x-icon">
+    <link rel="icon" href="favicon-web.png" type="image/x-icon" />
 
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css" />
 
     <script src="https://cdn.tailwindcss.com"></script>
 
     <script src="tailwind-config.js"></script>
 
     <script src="main.js" defer></script>
-</head>
+  </head>
 
-<body class="bg-background text-slate-300 font-sans min-h-screen flex flex-col antialiased">
-
-   <!-- Este contenedor padre se encarga de fijar el menú, darle el fondo oscuro y flotar sobre el contenido -->
-<div class="sticky top-0 z-50 w-full bg-[#0f172a]/70 backdrop-blur-md border-b border-slate-800 shadow-lg">
-    
-    <header class="w-full max-w-7xl mx-auto px-6 py-5 flex justify-between items-center relative">
+  <body
+    class="bg-background text-slate-300 font-sans min-h-screen flex flex-col antialiased"
+  >
+    <!-- Este contenedor padre se encarga de fijar el menú, darle el fondo oscuro y flotar sobre el contenido -->
+    <div
+      class="sticky top-0 z-50 w-full bg-[#0f172a]/70 backdrop-blur-md border-b border-slate-800 shadow-lg"
+    >
+      <header
+        class="w-full max-w-7xl mx-auto px-6 py-5 flex justify-between items-center relative"
+      >
         <div class="flex items-center gap-3 text-white font-bold text-xl">
-            <div class="bg-primary/20 text-primary p-1.5 rounded-md">
-                <i class="fa-solid fa-code text-sm"></i>
-            </div>
-            Fran Rebollo
+          <div class="bg-primary/20 text-primary p-1.5 rounded-md">
+            <i class="fa-solid fa-code text-sm"></i>
+          </div>
+          Fran Rebollo
         </div>
 
         <nav class="hidden md:flex gap-8 text-sm font-medium text-slate-400">
-            <a href="#main" class="hover:text-white transition">Inicio</a>
-            <a href="#proyectos" class="hover:text-white transition">Proyectos</a>
-            <a href="#habilidades" class="hover:text-white transition">Habilidades</a>
-            <a href="#sobre-mi" class="hover:text-white transition">Sobre mí</a>
-            <a href="#contacto" class="hover:text-white transition">Contacto</a>
+          <a href="#main" class="hover:text-white transition">Inicio</a>
+          <a href="#proyectos" class="hover:text-white transition">Proyectos</a>
+          <a href="#habilidades" class="hover:text-white transition"
+            >Habilidades</a
+          >
+          <a href="#sobre-mi" class="hover:text-white transition">Sobre mí</a>
+          <a href="#contacto" class="hover:text-white transition">Contacto</a>
         </nav>
 
-        <a href="#contacto"
-            class="btn-contactar hidden md:block bg-primary hover:bg-blue-600 text-white px-5 py-2.5 rounded-lg text-sm font-semibold transition">
-            Contactar
+        <a
+          href="#contacto"
+          class="btn-contactar hidden md:block bg-primary hover:bg-blue-600 text-white px-5 py-2.5 rounded-lg text-sm font-semibold transition"
+        >
+          Contactar
         </a>
-        
-        <button id="btn-menu" class="md:hidden text-slate-400 hover:text-white transition text-2xl relative">
-            <i class="fa-solid fa-bars"></i>
-        </button> <!-- Cerramos correctamente la etiqueta del botón aquí -->
+
+        <button
+          id="btn-menu"
+          class="md:hidden text-slate-400 hover:text-white transition text-2xl relative"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+        <!-- Cerramos correctamente la etiqueta del botón aquí -->
 
         <!-- Menú móvil corregido: ahora se posiciona respecto al contenedor fijado -->
-        <div id="menu-movil"
-            class="hidden absolute top-full left-0 w-full bg-surface/95 backdrop-blur-md border-b border-slate-700/50 shadow-2xl flex-col items-center gap-6 py-8 md:hidden">
-            <a href="#main" class="text-lg font-medium text-slate-300 hover:text-white transition">Inicio</a>
-            <a href="#proyectos" class="text-lg font-medium text-slate-300 hover:text-white transition">Proyectos</a>
-            <a href="#habilidades" class="text-lg font-medium text-slate-300 hover:text-white transition">Habilidades</a>
-            <a href="#sobre-mi" class="text-lg font-medium text-slate-300 hover:text-white transition">Sobre mí</a>
-            <a href="#contacto" class="text-lg font-medium text-slate-300 hover:text-white transition">Contacto</a>
-            <a href="#contacto"
-                class="btn-contactar text-center w-11/12 max-w-[300px] mt-4 bg-primary hover:bg-blue-600 text-white px-6 py-3 rounded-xl font-medium transition">
-                Contactar
-            </a>
+        <div
+          id="menu-movil"
+          class="hidden absolute top-full left-0 w-full bg-surface/95 backdrop-blur-md border-b border-slate-700/50 shadow-2xl flex-col items-center gap-6 py-8 md:hidden"
+        >
+          <a
+            href="#main"
+            class="text-lg font-medium text-slate-300 hover:text-white transition"
+            >Inicio</a
+          >
+          <a
+            href="#proyectos"
+            class="text-lg font-medium text-slate-300 hover:text-white transition"
+            >Proyectos</a
+          >
+          <a
+            href="#habilidades"
+            class="text-lg font-medium text-slate-300 hover:text-white transition"
+            >Habilidades</a
+          >
+          <a
+            href="#sobre-mi"
+            class="text-lg font-medium text-slate-300 hover:text-white transition"
+            >Sobre mí</a
+          >
+          <a
+            href="#contacto"
+            class="text-lg font-medium text-slate-300 hover:text-white transition"
+            >Contacto</a
+          >
+          <a
+            href="#contacto"
+            class="btn-contactar text-center w-11/12 max-w-[300px] mt-4 bg-primary hover:bg-blue-600 text-white px-6 py-3 rounded-xl font-medium transition"
+          >
+            Contactar
+          </a>
         </div>
-    </header>
-</div>
-
-
-
+      </header>
+    </div>
 
     <!-- ESTE ES EL MAIN -->
 
-    <main id="main" class="flex-grow w-full max-w-7xl mx-auto px-6 py-12 md:py-20 flex flex-col lg:flex-row items-center justify-between gap-16">
-
-        <div class="w-full lg:w-1/2 flex flex-col items-start gap-6">
-            <div
-                class="inline-flex items-center gap-2 bg-surface/40 border border-slate-700/50 rounded-full px-4 py-1.5 backdrop-blur-sm">
-                <span class="relative flex h-2.5 w-2.5">
-                    <span
-                        class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
-                    <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-primary"></span>
-                </span>
-                <span class="text-[11px] font-bold text-primary uppercase tracking-wider">Disponible para nuevos
-                    retos</span>
-            </div>
-
-            <div class="flex flex-col gap-2">
-                <h1 class="text-5xl md:text-6xl lg:text-7xl font-extrabold text-white tracking-tight leading-tight">
-                    Hola, soy <span class="text-primary block md:inline">Fran</span><br class="hidden md:block">
-                    <span class="text-primary">Rebollo</span>
-                </h1>
-                <h2 class="text-xl md:text-2xl text-slate-400 font-medium mt-2">
-                    Estudiante de DAM <span class="text-slate-600 mx-2">|</span> Backend Developer
-                </h2>
-            </div>
-
-            <p class="text-slate-400 text-base md:text-lg leading-relaxed max-w-xl">
-                Apasionado por crear soluciones robustas, eficientes y escalables. Especializado en arquitectura de
-                software y el ecosistema del desarrollo multiplataforma.
-            </p>
-
-            <div class="flex flex-wrap gap-4 mt-2">
-                <a href="#proyectos"
-                    class="bg-primary text-white px-6 py-3 rounded-xl font-medium flex items-center gap-2 hover:bg-blue-600 transition shadow-[0_0_20px_rgba(29,139,248,0.4)]">
-                    Ver mis proyectos
-                    <i class="fa-solid fa-arrow-right text-sm"></i>
-                </a>
-                <a href="#contacto"
-                    class="btn-contactar bg-transparent border border-slate-700 text-white px-6 py-3 rounded-xl font-medium hover:bg-slate-800 transition">
-                    Contactar
-                </a>
-            </div>
-
-            <div class="flex items-center gap-5 mt-6">
-                <a href="https://github.com/franrg19" class="text-slate-400 hover:text-white transition text-2xl" target="_blank"><i
-                        class="fa-brands fa-github"></i></a>
-                <a href="https://www.linkedin.com/in/francisco-rebollo-gonzalez/"
-                    class="text-slate-400 hover:text-white transition text-2xl" target="_blank"><i
-                        class="fa-brands fa-linkedin"></i></a>
-                <div class="h-[1px] w-12 bg-slate-700 mx-2"></div>
-                <span class="text-xs font-semibold tracking-widest text-slate-500 uppercase">Redes Sociales</span>
-            </div>
+    <main
+      id="main"
+      class="flex-grow w-full max-w-7xl mx-auto px-6 py-12 md:py-20 flex flex-col lg:flex-row items-center justify-between gap-16"
+    >
+      <div class="w-full lg:w-1/2 flex flex-col items-start gap-6">
+        <div
+          class="inline-flex items-center gap-2 bg-surface/40 border border-slate-700/50 rounded-full px-4 py-1.5 backdrop-blur-sm"
+        >
+          <span class="relative flex h-2.5 w-2.5">
+            <span
+              class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"
+            ></span>
+            <span
+              class="relative inline-flex rounded-full h-2.5 w-2.5 bg-primary"
+            ></span>
+          </span>
+          <span
+            class="text-[11px] font-bold text-primary uppercase tracking-wider"
+            >Disponible para nuevos retos</span
+          >
         </div>
 
-        <div class="w-full lg:w-1/2 flex justify-center lg:justify-end">
+        <div class="flex flex-col gap-2">
+          <h1
+            class="text-5xl md:text-6xl lg:text-7xl font-extrabold text-white tracking-tight leading-tight"
+          >
+            Hola, soy <span class="text-primary block md:inline">Fran</span
+            ><br class="hidden md:block" />
+            <span class="text-primary">Rebollo</span>
+          </h1>
+          <h2 class="text-xl md:text-2xl text-slate-400 font-medium mt-2">
+            Estudiante de DAM <span class="text-slate-600 mx-2">|</span> Backend
+            Developer
+          </h2>
+        </div>
+
+        <p class="text-slate-400 text-base md:text-lg leading-relaxed max-w-xl">
+          Apasionado por crear soluciones robustas, eficientes y escalables.
+          Especializado en arquitectura de software y el ecosistema del
+          desarrollo multiplataforma.
+        </p>
+
+        <div class="flex flex-wrap gap-4 mt-2">
+          <a
+            href="#proyectos"
+            class="bg-primary text-white px-6 py-3 rounded-xl font-medium flex items-center gap-2 hover:bg-blue-600 transition shadow-[0_0_20px_rgba(29,139,248,0.4)]"
+          >
+            Ver mis proyectos
+            <i class="fa-solid fa-arrow-right text-sm"></i>
+          </a>
+          <a
+            href="#contacto"
+            class="btn-contactar bg-transparent border border-slate-700 text-white px-6 py-3 rounded-xl font-medium hover:bg-slate-800 transition"
+          >
+            Contactar
+          </a>
+        </div>
+
+        <div class="flex items-center gap-5 mt-6">
+          <a
+            href="https://github.com/franrg19"
+            class="text-slate-400 hover:text-white transition text-2xl"
+            target="_blank"
+            ><i class="fa-brands fa-github"></i
+          ></a>
+          <a
+            href="https://www.linkedin.com/in/francisco-rebollo-gonzalez/"
+            class="text-slate-400 hover:text-white transition text-2xl"
+            target="_blank"
+            ><i class="fa-brands fa-linkedin"></i
+          ></a>
+          <div class="h-[1px] w-12 bg-slate-700 mx-2"></div>
+          <span
+            class="text-xs font-semibold tracking-widest text-slate-500 uppercase"
+            >Redes Sociales</span
+          >
+        </div>
+      </div>
+
+      <div class="w-full lg:w-1/2 flex justify-center lg:justify-end">
+        <div
+          class="w-full max-w-[500px] bg-surface rounded-2xl border border-slate-700/50 shadow-2xl overflow-hidden relative"
+        >
+          <div
+            class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-3/4 h-3/4 bg-primary/20 blur-[80px] rounded-full z-0 pointer-events-none"
+          ></div>
+
+          <div
+            class="bg-surface border-b border-slate-700/50 px-4 py-3 flex items-center gap-2 relative z-10"
+          >
+            <div class="w-3 h-3 rounded-full bg-red-500"></div>
+            <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+            <div class="w-3 h-3 rounded-full bg-green-500"></div>
+          </div>
+
+          <div class="p-6 relative z-10">
             <div
-                class="w-full max-w-[500px] bg-surface rounded-2xl border border-slate-700/50 shadow-2xl overflow-hidden relative">
+              class="bg-background rounded-xl h-[300px] border border-slate-700/30 flex flex-col items-center justify-center relative overflow-hidden"
+            >
+              <div class="absolute inset-0 opacity-20">
                 <div
-                    class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-3/4 h-3/4 bg-primary/20 blur-[80px] rounded-full z-0 pointer-events-none">
-                </div>
-
-                <div class="bg-surface border-b border-slate-700/50 px-4 py-3 flex items-center gap-2 relative z-10">
-                    <div class="w-3 h-3 rounded-full bg-red-500"></div>
-                    <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
-                    <div class="w-3 h-3 rounded-full bg-green-500"></div>
-                </div>
-
-                <div class="p-6 relative z-10">
-                    <div
-                        class="bg-background rounded-xl h-[300px] border border-slate-700/30 flex flex-col items-center justify-center relative overflow-hidden">
-                        <div class="absolute inset-0 opacity-20">
-                            <div class="absolute top-1/2 left-0 w-full h-[1px] bg-primary transform -rotate-12"></div>
-                            <div
-                                class="absolute top-1/3 left-0 w-full h-[1px] bg-primary transform -rotate-12 translate-y-4">
-                            </div>
-                            <div
-                                class="absolute top-2/3 left-0 w-full h-[1px] bg-primary transform -rotate-12 -translate-y-4">
-                            </div>
-                        </div>
-                        <i class="fa-solid fa-file-code text-7xl text-primary/30 z-10"></i>
-                        <i
-                            class="fa-solid fa-code text-4xl text-primary z-20 absolute mt-12 ml-10 drop-shadow-[0_0_10px_rgba(29,139,248,0.8)]"></i>
-                    </div>
-                    <div class="mt-6 flex flex-col gap-3">
-                        <div class="h-2 w-3/4 bg-slate-700/50 rounded-full"></div>
-                        <div class="h-2 w-1/2 bg-slate-700/50 rounded-full"></div>
-                        <div class="h-2 w-5/6 bg-slate-700/50 rounded-full mt-2"></div>
-                    </div>
-                </div>
+                  class="absolute top-1/2 left-0 w-full h-[1px] bg-primary transform -rotate-12"
+                ></div>
+                <div
+                  class="absolute top-1/3 left-0 w-full h-[1px] bg-primary transform -rotate-12 translate-y-4"
+                ></div>
+                <div
+                  class="absolute top-2/3 left-0 w-full h-[1px] bg-primary transform -rotate-12 -translate-y-4"
+                ></div>
+              </div>
+              <i
+                class="fa-solid fa-file-code text-7xl text-primary/30 z-10"
+              ></i>
+              <i
+                class="fa-solid fa-code text-4xl text-primary z-20 absolute mt-12 ml-10 drop-shadow-[0_0_10px_rgba(29,139,248,0.8)]"
+              ></i>
             </div>
+            <div class="mt-6 flex flex-col gap-3">
+              <div class="h-2 w-3/4 bg-slate-700/50 rounded-full"></div>
+              <div class="h-2 w-1/2 bg-slate-700/50 rounded-full"></div>
+              <div class="h-2 w-5/6 bg-slate-700/50 rounded-full mt-2"></div>
+            </div>
+          </div>
         </div>
+      </div>
     </main>
-
-
-
-
-
-
-
 
     <!-- SECCION DE PROYECTOS -->
 
-     <section id="proyectos" class="w-full max-w-7xl mx-auto px-6 py-24">
+    <section id="proyectos" class="w-full max-w-7xl mx-auto px-6 py-24">
+      <div class="mb-12 md:mb-16">
+        <h2
+          class="text-3xl md:text-4xl font-extrabold text-white mb-4 flex items-center gap-3"
+        >
+          <span class="text-primary"
+            ><i class="fa-solid fa-code-branch"></i
+          ></span>
+          Proyectos Destacados
+        </h2>
+        <p class="text-slate-400 text-lg max-w-2xl">
+          Una selección de mis prácticas en DAM y proyectos personales donde
+          aplico arquitectura limpia, bases de datos y desarrollo
+          multiplataforma.
+        </p>
+      </div>
 
-        <div class="mb-12 md:mb-16">
-            <h2 class="text-3xl md:text-4xl font-extrabold text-white mb-4 flex items-center gap-3">
-                <span class="text-primary"><i class="fa-solid fa-code-branch"></i></span>
-                Proyectos Destacados
-            </h2>
-            <p class="text-slate-400 text-lg max-w-2xl">
-                Una selección de mis prácticas en DAM y proyectos personales donde aplico arquitectura limpia, bases de
-                datos y desarrollo multiplataforma.
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- PROYECTO 1 -->
+        <article
+          class="group bg-surface border border-slate-700/50 rounded-2xl overflow-hidden hover:-translate-y-2 hover:shadow-[0_10px_30px_rgba(29,139,248,0.15)] hover:border-primary/50 transition-all duration-300 flex flex-col"
+        >
+          <div
+            class="h-48 bg-slate-800 relative overflow-hidden flex items-center justify-center border-b border-slate-700/50"
+          >
+            <div
+              class="absolute inset-0 bg-gradient-to-br from-primary/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+            ></div>
+            <i
+              class="fa-solid fa-server text-6xl text-slate-600 group-hover:text-primary transition-colors duration-300 transform group-hover:scale-110"
+            ></i>
+          </div>
+
+          <div class="p-6 flex flex-col flex-grow">
+            <h3
+              class="text-xl font-bold text-white mb-2 group-hover:text-primary transition-colors"
+            >
+              User Manager API (en desarrollo)
+            </h3>
+            <p class="text-slate-400 text-sm mb-6 flex-grow text-justify">
+              Este proyecto tiene como objetivo construir paso a paso una API
+              REST capaz de gestionar usuarios, autenticación, roles, seguridad,
+              base de datos e integración con un frontend.
             </p>
-        </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="flex flex-wrap gap-2 mb-6">
+              <span
+                class="text-[10px] uppercase tracking-wider font-bold px-2.5 py-1 rounded-md bg-primary/10 text-primary border border-primary/20"
+                >TypeScript</span
+              >
+              <span
+                class="text-[10px] uppercase tracking-wider font-bold px-2.5 py-1 rounded-md bg-primary/10 text-primary border border-primary/20"
+                >Express</span
+              >
+              <span
+                class="text-[10px] uppercase tracking-wider font-bold px-2.5 py-1 rounded-md bg-primary/10 text-primary border border-primary/20"
+                >PostgreSQL</span
+              >
+            </div>
 
+            <div
+              class="flex items-center gap-4 pt-4 border-t border-slate-700/50"
+            >
+              <a
+                href="https://github.com/franrg19/UserManagerAPI"
+                target="_blank"
+                class="text-slate-400 hover:text-white transition flex items-center gap-2 text-sm font-medium"
+              >
+                <i class="fa-brands fa-github text-lg"></i> Código
+              </a>
+            </div>
+          </div>
+        </article>
 
-            <!-- PROYECTO 1 -->
-            <article
-                class="group bg-surface border border-slate-700/50 rounded-2xl overflow-hidden hover:-translate-y-2 hover:shadow-[0_10px_30px_rgba(29,139,248,0.15)] hover:border-primary/50 transition-all duration-300 flex flex-col">
-                <div
-                    class="h-48 bg-slate-800 relative overflow-hidden flex items-center justify-center border-b border-slate-700/50">
-                    <div
-                        class="absolute inset-0 bg-gradient-to-br from-primary/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                    </div>
-                    <i
-                        class="fa-solid fa-server text-6xl text-slate-600 group-hover:text-primary transition-colors duration-300 transform group-hover:scale-110"></i>
-                </div>
+        <!-- PROYECTO 2 -->
+        <article
+          class="group bg-surface border border-slate-700/50 rounded-2xl overflow-hidden hover:-translate-y-2 hover:shadow-[0_10px_30px_rgba(29,139,248,0.15)] hover:border-primary/50 transition-all duration-300 flex flex-col"
+        >
+          <div
+            class="h-48 bg-slate-800 relative overflow-hidden flex items-center justify-center border-b border-slate-700/50"
+          >
+            <div
+              class="absolute inset-0 bg-gradient-to-br from-orange-500/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+            ></div>
+            <i
+              class="fa-solid fa-mobile-screen-button text-6xl text-slate-600 group-hover:text-orange-500 transition-colors duration-300 transform group-hover:scale-110"
+            ></i>
+          </div>
 
-                <div class="p-6 flex flex-col flex-grow">
-                    <h3 class="text-xl font-bold text-white mb-2 group-hover:text-primary transition-colors">
-                        User Manager API (en desarrollo)
-                    </h3>
-                    <p class="text-slate-400 text-sm mb-6 flex-grow text-justify">
-                        Este proyecto tiene como objetivo construir paso a paso una API REST capaz de gestionar usuarios, autenticación, roles, seguridad, base de datos e integración con un frontend.
-                    </p>
+          <div class="p-6 flex flex-col flex-grow">
+            <h3
+              class="text-xl font-bold text-white mb-2 group-hover:text-orange-500 transition-colors"
+            >
+              App Basketo
+            </h3>
+            <p class="text-slate-400 text-sm mb-6 flex-grow text-justify">
+              Desarrollo de un gestor de listas de compra en Java y JavaFX,
+              aplicando Programación Orientada a Objetos (POO) para crear una
+              interfaz gráfica moderna e intuitiva.
+            </p>
 
-                    <div class="flex flex-wrap gap-2 mb-6">
-                        <span
-                            class="text-[10px] uppercase tracking-wider font-bold px-2.5 py-1 rounded-md bg-primary/10 text-primary border border-primary/20">TypeScript</span>
-                        <span
-                            class="text-[10px] uppercase tracking-wider font-bold px-2.5 py-1 rounded-md bg-primary/10 text-primary border border-primary/20">Express</span>
-                        <span
-                            class="text-[10px] uppercase tracking-wider font-bold px-2.5 py-1 rounded-md bg-primary/10 text-primary border border-primary/20">PostgreSQL</span>
-                    </div>
+            <div class="flex flex-wrap gap-2 mb-6">
+              <span
+                class="text-[10px] uppercase tracking-wider font-bold px-2.5 py-1 rounded-md bg-orange-500/10 text-orange-400 border border-orange-500/20"
+                >Java</span
+              >
 
-                    <div class="flex items-center gap-4 pt-4 border-t border-slate-700/50">
-                        <a href="https://github.com/franrg19/UserManagerAPI" target="_blank"
-                            class="text-slate-400 hover:text-white transition flex items-center gap-2 text-sm font-medium">
-                            <i class="fa-brands fa-github text-lg"></i> Código
-                        </a>
-                        
-                    </div>
-                </div>
-            </article>
+              <span
+                class="text-[10px] uppercase tracking-wider font-bold px-2.5 py-1 rounded-md bg-orange-500/10 text-orange-400 border border-orange-500/20"
+                >Java FX</span
+              >
+            </div>
 
-            <!-- PROYECTO 2 -->
-            <article
-                class="group bg-surface border border-slate-700/50 rounded-2xl overflow-hidden hover:-translate-y-2 hover:shadow-[0_10px_30px_rgba(29,139,248,0.15)] hover:border-primary/50 transition-all duration-300 flex flex-col">
-                <div
-                    class="h-48 bg-slate-800 relative overflow-hidden flex items-center justify-center border-b border-slate-700/50">
-                    <div
-                        class="absolute inset-0 bg-gradient-to-br from-orange-500/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                    </div>
-                    <i
-                        class="fa-solid fa-mobile-screen-button text-6xl text-slate-600 group-hover:text-orange-500 transition-colors duration-300 transform group-hover:scale-110"></i>
-                </div>
+            <div
+              class="flex items-center gap-4 pt-4 border-t border-slate-700/50"
+            >
+              <a
+                href="https://github.com/franrg19/Basketo_app_EV_Interfaces"
+                target="_blank"
+                class="text-slate-400 hover:text-white transition flex items-center gap-2 text-sm font-medium"
+              >
+                <i class="fa-brands fa-github text-lg"></i> Código
+              </a>
+            </div>
+          </div>
+        </article>
 
-                <div class="p-6 flex flex-col flex-grow">
-                    <h3 class="text-xl font-bold text-white mb-2 group-hover:text-orange-500 transition-colors">
-                        App Basketo
-                    </h3>
-                    <p class="text-slate-400 text-sm mb-6 flex-grow text-justify">
-                        Desarrollo de un gestor de listas de compra en Java y JavaFX, aplicando Programación Orientada a Objetos (POO) para crear una interfaz gráfica moderna e intuitiva.
-                    </p>
+        <!-- PROYECTO 3 -->
+        <article
+          class="group bg-surface border border-slate-700/50 rounded-2xl overflow-hidden hover:-translate-y-2 hover:shadow-[0_10px_30px_rgba(29,139,248,0.15)] hover:border-primary/50 transition-all duration-300 flex flex-col"
+        >
+          <div
+            class="h-48 bg-slate-800 relative overflow-hidden flex items-center justify-center border-b border-slate-700/50"
+          >
+            <div
+              class="absolute inset-0 bg-gradient-to-br from-green-500/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+            ></div>
+            <i
+              class="fa-brands fa-instagram text-6xl text-slate-600 group-hover:text-green-400 transition-colors duration-300 transform group-hover:scale-110"
+            ></i>
+          </div>
 
-                    <div class="flex flex-wrap gap-2 mb-6">
-                        <span
-                            class="text-[10px] uppercase tracking-wider font-bold px-2.5 py-1 rounded-md bg-orange-500/10 text-orange-400 border border-orange-500/20">Java</span>
-                        
-                        <span
-                            class="text-[10px] uppercase tracking-wider font-bold px-2.5 py-1 rounded-md bg-orange-500/10 text-orange-400 border border-orange-500/20">Java FX</span>
-                    </div>
+          <div class="p-6 flex flex-col flex-grow">
+            <h3
+              class="text-xl font-bold text-white mb-2 group-hover:text-green-400 transition-colors"
+            >
+              Insta Málaga
+            </h3>
+            <p class="text-slate-400 text-sm mb-6 flex-grow text-justify">
+              Aplicación Android en Kotlin que muestra una galería fotográfica
+              interactiva de Málaga. Implementa navegación avanzada entre
+              pantallas y diseño adaptado a dispositivos móviles.
+            </p>
 
-                    <div class="flex items-center gap-4 pt-4 border-t border-slate-700/50">
-                        <a href="https://github.com/franrg19/Basketo_app_EV_Interfaces" target="_blank"
-                            class="text-slate-400 hover:text-white transition flex items-center gap-2 text-sm font-medium">
-                            <i class="fa-brands fa-github text-lg"></i> Código
-                        </a>
-                    </div>
-                </div>
-            </article>
+            <div class="flex flex-wrap gap-2 mb-6">
+              <span
+                class="text-[10px] uppercase tracking-wider font-bold px-2.5 py-1 rounded-md bg-green-500/10 text-green-400 border border-green-500/20"
+                >Kotlin</span
+              >
+            </div>
 
-            <!-- PROYECTO 3 -->
-            <article
-                class="group bg-surface border border-slate-700/50 rounded-2xl overflow-hidden hover:-translate-y-2 hover:shadow-[0_10px_30px_rgba(29,139,248,0.15)] hover:border-primary/50 transition-all duration-300 flex flex-col">
-                <div
-                    class="h-48 bg-slate-800 relative overflow-hidden flex items-center justify-center border-b border-slate-700/50">
-                    <div
-                        class="absolute inset-0 bg-gradient-to-br from-green-500/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                    </div>
-                    <i
-                        class="fa-brands fa-instagram text-6xl text-slate-600 group-hover:text-green-400 transition-colors duration-300 transform group-hover:scale-110"></i>
-                </div>
+            <div
+              class="flex items-center gap-4 pt-4 border-t border-slate-700/50"
+            >
+              <a
+                href="https://github.com/franrg19/InstaMalaga---PMDM"
+                target="_blank"
+                class="text-slate-400 hover:text-white transition flex items-center gap-2 text-sm font-medium"
+              >
+                <i class="fa-brands fa-github text-lg"></i> Código
+              </a>
+            </div>
+          </div>
+        </article>
 
-                <div class="p-6 flex flex-col flex-grow">
-                    <h3 class="text-xl font-bold text-white mb-2 group-hover:text-green-400 transition-colors">
-                        Insta Málaga
-                    </h3>
-                    <p class="text-slate-400 text-sm mb-6 flex-grow text-justify">
-                        Aplicación Android en Kotlin que muestra una galería fotográfica interactiva de Málaga. Implementa navegación avanzada entre pantallas 
-                        y diseño adaptado a dispositivos móviles.
-                    </p>
+        <!-- PROYECTO 4 -->
 
-                    <div class="flex flex-wrap gap-2 mb-6">
-                        <span
-                            class="text-[10px] uppercase tracking-wider font-bold px-2.5 py-1 rounded-md bg-green-500/10 text-green-400 border border-green-500/20">Kotlin</span>
-                        
-                    </div>
+        <article
+          class="group bg-surface border border-slate-700/50 rounded-2xl overflow-hidden hover:-translate-y-2 hover:shadow-[0_10px_30px_rgba(29,139,248,0.15)] hover:border-primary/50 transition-all duration-300 flex flex-col"
+        >
+          <div
+            class="h-48 bg-slate-800 relative overflow-hidden flex items-center justify-center border-b border-slate-700/50"
+          >
+            <div
+              class="absolute inset-0 bg-gradient-to-br from-orange-500/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+            ></div>
+            <i
+              class="fa-brands fa-java text-6xl text-slate-600 group-hover:text-orange-400 transition-colors duration-300 transform group-hover:scale-110"
+            ></i>
+          </div>
 
-                    <div class="flex items-center gap-4 pt-4 border-t border-slate-700/50">
-                        <a href="https://github.com/franrg19/InstaMalaga---PMDM" target="_blank"
-                            class="text-slate-400 hover:text-white transition flex items-center gap-2 text-sm font-medium">
-                            <i class="fa-brands fa-github text-lg"></i> Código
-                        </a>
-                        
-                    </div>
-                </div>
-            </article>
+          <div class="p-6 flex flex-col flex-grow">
+            <h3
+              class="text-xl font-bold text-white mb-2 group-hover:text-orange-400 transition-colors"
+            >
+              Simulación Cafeteria Java
+            </h3>
+            <p class="text-slate-400 text-sm mb-6 flex-grow text-justify">
+              Desarrollo en Java de un simulador de cafetería automática,
+              resolviendo el problema clásico de Productor-Consumidor mediante
+              el uso de monitores e hilos concurrentes.
+            </p>
 
-            <!-- PROYECTO 4 -->
+            <div class="flex flex-wrap gap-2 mb-6">
+              <span
+                class="text-[10px] uppercase tracking-wider font-bold px-2.5 py-1 rounded-md bg-orange-500/10 text-orange-400 border border-orange-500/20"
+                >Java</span
+              >
+            </div>
 
-            <article
-                class="group bg-surface border border-slate-700/50 rounded-2xl overflow-hidden hover:-translate-y-2 hover:shadow-[0_10px_30px_rgba(29,139,248,0.15)] hover:border-primary/50 transition-all duration-300 flex flex-col">
-                <div
-                    class="h-48 bg-slate-800 relative overflow-hidden flex items-center justify-center border-b border-slate-700/50">
-                    <div
-                        class="absolute inset-0 bg-gradient-to-br from-orange-500/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                    </div>
-                    <i
-                        class="fa-brands fa-java text-6xl text-slate-600 group-hover:text-orange-400 transition-colors duration-300 transform group-hover:scale-110"></i>
-                </div>
+            <div
+              class="flex items-center gap-4 pt-4 border-t border-slate-700/50"
+            >
+              <a
+                href="https://github.com/franrg19/PSP_Proyecto_Hilos_Cafeteria"
+                target="_blank"
+                class="text-slate-400 hover:text-white transition flex items-center gap-2 text-sm font-medium"
+              >
+                <i class="fa-brands fa-github text-lg"></i> Código
+              </a>
+            </div>
+          </div>
+        </article>
 
-                <div class="p-6 flex flex-col flex-grow">
-                    <h3 class="text-xl font-bold text-white mb-2 group-hover:text-orange-400 transition-colors">
-                        Simulación Cafeteria Java
-                    </h3>
-                    <p class="text-slate-400 text-sm mb-6 flex-grow text-justify">
-                        Desarrollo en Java de un simulador de cafetería automática, resolviendo el problema clásico de Productor-Consumidor mediante el uso de monitores e hilos concurrentes.
-                    </p>
+        <!-- PROYECTO 5 -->
+        <article
+          class="group bg-surface border border-slate-700/50 rounded-2xl overflow-hidden hover:-translate-y-2 hover:shadow-[0_10px_30px_rgba(29,139,248,0.15)] hover:border-primary/50 transition-all duration-300 flex flex-col"
+        >
+          <div
+            class="h-48 bg-slate-800 relative overflow-hidden flex items-center justify-center border-b border-slate-700/50"
+          >
+            <div
+              class="absolute inset-0 bg-gradient-to-br from-blue-500/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+            ></div>
+            <i
+              class="fa-brands fa-python text-6xl text-slate-600 group-hover:text-blue-400 transition-colors duration-300 transform group-hover:scale-110"
+            ></i>
+          </div>
 
-                    <div class="flex flex-wrap gap-2 mb-6">
-                        <span
-                            class="text-[10px] uppercase tracking-wider font-bold px-2.5 py-1 rounded-md bg-orange-500/10 text-orange-400 border border-orange-500/20">Java</span>
-                        
-                    </div>
+          <div class="p-6 flex flex-col flex-grow">
+            <h3
+              class="text-xl font-bold text-white mb-2 group-hover:text-blue-400 transition-colors"
+            >
+              Quiz Python Game
+            </h3>
+            <p class="text-slate-400 text-sm mb-6 flex-grow text-justify">
+              Aplicación de consola en Python para realizar cuestionarios tipo
+              test. Incluye gestión de puntuaciones, ranking de usuarios y
+              almacenamiento de resultados en archivos locales.
+            </p>
 
-                    <div class="flex items-center gap-4 pt-4 border-t border-slate-700/50">
-                        <a href="https://github.com/franrg19/PSP_Proyecto_Hilos_Cafeteria" target="_blank"
-                            class="text-slate-400 hover:text-white transition flex items-center gap-2 text-sm font-medium">
-                            <i class="fa-brands fa-github text-lg"></i> Código
-                        </a>
-                        
-                    </div>
-                </div>
-            </article>
-            
-            <!-- PROYECTO 5 -->
-             <article
-                class="group bg-surface border border-slate-700/50 rounded-2xl overflow-hidden hover:-translate-y-2 hover:shadow-[0_10px_30px_rgba(29,139,248,0.15)] hover:border-primary/50 transition-all duration-300 flex flex-col">
-                <div
-                    class="h-48 bg-slate-800 relative overflow-hidden flex items-center justify-center border-b border-slate-700/50">
-                    <div
-                        class="absolute inset-0 bg-gradient-to-br from-blue-500/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                    </div>
-                    <i
-                        class="fa-brands fa-python text-6xl text-slate-600 group-hover:text-blue-400 transition-colors duration-300 transform group-hover:scale-110"></i>
-                </div>
+            <div class="flex flex-wrap gap-2 mb-6">
+              <span
+                class="text-[10px] uppercase tracking-wider font-bold px-2.5 py-1 rounded-md bg-blue-500/10 text-blue-400 border border-blue-500/20"
+                >Python</span
+              >
+            </div>
 
-                <div class="p-6 flex flex-col flex-grow">
-                    <h3 class="text-xl font-bold text-white mb-2 group-hover:text-blue-400 transition-colors">
-                        Quiz Python Game
-                    </h3>
-                    <p class="text-slate-400 text-sm mb-6 flex-grow text-justify">
-                        Aplicación de consola en Python para realizar cuestionarios tipo test. Incluye gestión de puntuaciones, ranking de usuarios y almacenamiento de resultados en archivos locales.
-                    </p>
+            <div
+              class="flex items-center gap-4 pt-4 border-t border-slate-700/50"
+            >
+              <a
+                href="https://github.com/franrg19/EvalCont-MPO-Python"
+                target="_blank"
+                class="text-slate-400 hover:text-white transition flex items-center gap-2 text-sm font-medium"
+              >
+                <i class="fa-brands fa-github text-lg"></i> Código
+              </a>
+            </div>
+          </div>
+        </article>
 
-                    <div class="flex flex-wrap gap-2 mb-6">
-                        <span
-                            class="text-[10px] uppercase tracking-wider font-bold px-2.5 py-1 rounded-md bg-blue-500/10 text-blue-400 border border-blue-500/20">Python</span>
-                        
-                    </div>
+        <!-- PROYECTO 6 -->
+        <article
+          class="group bg-surface border border-slate-700/50 rounded-2xl overflow-hidden hover:-translate-y-2 hover:shadow-[0_10px_30px_rgba(29,139,248,0.15)] hover:border-primary/50 transition-all duration-300 flex flex-col"
+        >
+          <div
+            class="h-48 bg-slate-800 relative overflow-hidden flex items-center justify-center border-b border-slate-700/50"
+          >
+            <div
+              class="absolute inset-0 bg-gradient-to-br from-orange-500/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+            ></div>
+            <i
+              class="fa-brands fa-java text-6xl text-slate-600 group-hover:text-orange-400 transition-colors duration-300 transform group-hover:scale-110"
+            ></i>
+          </div>
 
-                    <div class="flex items-center gap-4 pt-4 border-t border-slate-700/50">
-                        <a href="https://github.com/franrg19/EvalCont-MPO-Python" target="_blank"
-                            class="text-slate-400 hover:text-white transition flex items-center gap-2 text-sm font-medium">
-                            <i class="fa-brands fa-github text-lg"></i> Código
-                        </a>
-                        
-                    </div>
-                </div>
-            </article>
+          <div class="p-6 flex flex-col flex-grow">
+            <h3
+              class="text-xl font-bold text-white mb-2 group-hover:text-orange-400 transition-colors"
+            >
+              Pro-Shop Golf Management System
+            </h3>
+            <p class="text-slate-400 text-sm mb-6 flex-grow text-justify">
+              Desarrollo de un sistema de gestión comercial para tiendas de
+              golf, implementando operaciones CRUD, persistencia de datos y
+              consultas avanzadas mediante JDBC.
+            </p>
 
-            <!-- PROYECTO 6 -->
-             <article
-                class="group bg-surface border border-slate-700/50 rounded-2xl overflow-hidden hover:-translate-y-2 hover:shadow-[0_10px_30px_rgba(29,139,248,0.15)] hover:border-primary/50 transition-all duration-300 flex flex-col">
-                <div
-                    class="h-48 bg-slate-800 relative overflow-hidden flex items-center justify-center border-b border-slate-700/50">
-                    <div
-                        class="absolute inset-0 bg-gradient-to-br from-orange-500/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                    </div>
-                    <i class="fa-brands fa-java text-6xl text-slate-600 group-hover:text-orange-400 transition-colors duration-300 transform group-hover:scale-110"></i>
-        
-                </div>
+            <div class="flex flex-wrap gap-2 mb-6">
+              <span
+                class="text-[10px] uppercase tracking-wider font-bold px-2.5 py-1 rounded-md bg-orange-500/10 text-orange-400 border border-orange-500/20"
+                >Java</span
+              >
+              <span
+                class="text-[10px] uppercase tracking-wider font-bold px-2.5 py-1 rounded-md bg-orange-500/10 text-orange-400 border border-orange-500/20"
+                >JDBC</span
+              >
+            </div>
 
-                <div class="p-6 flex flex-col flex-grow">
-                    <h3 class="text-xl font-bold text-white mb-2 group-hover:text-orange-400 transition-colors">
-                        Pro-Shop Golf Management System
-                    </h3>
-                    <p class="text-slate-400 text-sm mb-6 flex-grow text-justify">
-                        Desarrollo de un sistema de gestión comercial para tiendas de golf, implementando operaciones CRUD, persistencia de datos y consultas avanzadas mediante JDBC.
-                    </p>
+            <div
+              class="flex items-center gap-4 pt-4 border-t border-slate-700/50"
+            >
+              <a
+                href="https://github.com/franrg19/CRUD-Proshop"
+                target="_blank"
+                class="text-slate-400 hover:text-white transition flex items-center gap-2 text-sm font-medium"
+              >
+                <i class="fa-brands fa-github text-lg"></i> Código
+              </a>
+            </div>
+          </div>
+        </article>
 
-                    <div class="flex flex-wrap gap-2 mb-6">
-                        <span class="text-[10px] uppercase tracking-wider font-bold px-2.5 py-1 rounded-md bg-orange-500/10 text-orange-400 border border-orange-500/20">Java</span>
-                        <span class="text-[10px] uppercase tracking-wider font-bold px-2.5 py-1 rounded-md bg-orange-500/10 text-orange-400 border border-orange-500/20">JDBC</span>
-                    </div>
+        <!--Proyecto 7-->
 
-                    <div class="flex items-center gap-4 pt-4 border-t border-slate-700/50">
-                        <a href="https://github.com/franrg19/CRUD-Proshop" target="_blank"
-                            class="text-slate-400 hover:text-white transition flex items-center gap-2 text-sm font-medium">
-                            <i class="fa-brands fa-github text-lg"></i> Código
-                        </a>
-                        
-                    </div>
-                </div>
-            </article>
+        <article
+          class="group bg-surface border border-slate-700/50 rounded-2xl overflow-hidden hover:-translate-y-2 hover:shadow-[0_10px_30px_rgba(29,139,248,0.15)] hover:border-primary/50 transition-all duration-300 flex flex-col"
+        >
+          <div
+            class="h-48 bg-slate-800 relative overflow-hidden flex items-center justify-center border-b border-slate-700/50"
+          >
+            <div
+              class="absolute inset-0 bg-gradient-to-br from-orange-500/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+            ></div>
+            <i
+              class="fa-brands fa-java text-6xl text-slate-600 group-hover:text-orange-400 transition-colors duration-300 transform group-hover:scale-110"
+            ></i>
+          </div>
 
-            <!--Proyecto 7-->
+          <div class="p-6 flex flex-col flex-grow">
+            <h3
+              class="text-xl font-bold text-white mb-2 group-hover:text-orange-400 transition-colors"
+            >
+              Super-Paco-SpringBoot
+            </h3>
+            <p class="text-slate-400 text-sm mb-6 flex-grow text-justify">
+              API REST desarrollada con Java y Spring Boot para la gestión de
+              productos y categorías de una tienda.
+            </p>
 
-            <article
-                class="group bg-surface border border-slate-700/50 rounded-2xl overflow-hidden hover:-translate-y-2 hover:shadow-[0_10px_30px_rgba(29,139,248,0.15)] hover:border-primary/50 transition-all duration-300 flex flex-col">
-                <div
-                    class="h-48 bg-slate-800 relative overflow-hidden flex items-center justify-center border-b border-slate-700/50">
-                    <div
-                        class="absolute inset-0 bg-gradient-to-br from-orange-500/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                    </div>
-                    <i class="fa-brands fa-java text-6xl text-slate-600 group-hover:text-orange-400 transition-colors duration-300 transform group-hover:scale-110"></i>
-        
-                </div>
+            <div class="flex flex-wrap gap-2 mb-6">
+              <span
+                class="text-[10px] uppercase tracking-wider font-bold px-2.5 py-1 rounded-md bg-orange-500/10 text-orange-400 border border-orange-500/20"
+                >Java</span
+              >
+              <span
+                class="text-[10px] uppercase tracking-wider font-bold px-2.5 py-1 rounded-md bg-orange-500/10 text-orange-400 border border-orange-500/20"
+                >Spring Boot</span
+              >
+              <span
+                class="text-[10px] uppercase tracking-wider font-bold px-2.5 py-1 rounded-md bg-orange-500/10 text-orange-400 border border-orange-500/20"
+                >Spring Data JPA</span
+              >
+              <span
+                class="text-[10px] uppercase tracking-wider font-bold px-2.5 py-1 rounded-md bg-orange-500/10 text-orange-400 border border-orange-500/20"
+                >Hibernate</span
+              >
+              <span
+                class="text-[10px] uppercase tracking-wider font-bold px-2.5 py-1 rounded-md bg-orange-500/10 text-orange-400 border border-orange-500/20"
+                >MySQL</span
+              >
+            </div>
 
-                <div class="p-6 flex flex-col flex-grow">
-                    <h3 class="text-xl font-bold text-white mb-2 group-hover:text-orange-400 transition-colors">
-                        Super-Paco-SpringBoot
-                    </h3>
-                    <p class="text-slate-400 text-sm mb-6 flex-grow text-justify">
-                        API REST desarrollada con Java y Spring Boot para la gestión de productos y categorías de una tienda.
-
-                    </p>
-
-                    <div class="flex flex-wrap gap-2 mb-6">
-                        <span class="text-[10px] uppercase tracking-wider font-bold px-2.5 py-1 rounded-md bg-orange-500/10 text-orange-400 border border-orange-500/20">Java</span>
-                        <span class="text-[10px] uppercase tracking-wider font-bold px-2.5 py-1 rounded-md bg-orange-500/10 text-orange-400 border border-orange-500/20">Spring Boot</span>
-                        <span class="text-[10px] uppercase tracking-wider font-bold px-2.5 py-1 rounded-md bg-orange-500/10 text-orange-400 border border-orange-500/20">Spring Data JPA</span>
-                        <span class="text-[10px] uppercase tracking-wider font-bold px-2.5 py-1 rounded-md bg-orange-500/10 text-orange-400 border border-orange-500/20">Hibernate</span>
-                        <span class="text-[10px] uppercase tracking-wider font-bold px-2.5 py-1 rounded-md bg-orange-500/10 text-orange-400 border border-orange-500/20">MySQL</span>
-
-
-
-                    </div>
-
-                    <div class="flex items-center gap-4 pt-4 border-t border-slate-700/50">
-                        <a href="https://github.com/franrg19/Springboot-Super-Paco.git" target="_blank"
-                            class="text-slate-400 hover:text-white transition flex items-center gap-2 text-sm font-medium">
-                            <i class="fa-brands fa-github text-lg"></i> Código
-                        </a>
-                        
-                    </div>
-                </div>
-            </article>
-             
-
-
-
-
-
-        </div>
-    </section> 
-
-
-
-
-
+            <div
+              class="flex items-center gap-4 pt-4 border-t border-slate-700/50"
+            >
+              <a
+                href="https://github.com/franrg19/Springboot-Super-Paco.git"
+                target="_blank"
+                class="text-slate-400 hover:text-white transition flex items-center gap-2 text-sm font-medium"
+              >
+                <i class="fa-brands fa-github text-lg"></i> Código
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
 
     <!-- SECCION HABILIDADES -->
 
     <section id="habilidades" class="w-full max-w-7xl mx-auto px-6 py-24">
+      <div class="mb-12 md:mb-16 flex flex-col items-center text-center">
+        <h2
+          class="text-3xl md:text-4xl font-extrabold text-white mb-4 flex items-center gap-3"
+        >
+          <span class="text-primary"
+            ><i class="fa-solid fa-layer-group"></i
+          ></span>
+          Habilidades Técnicas
+        </h2>
+        <p class="text-slate-400 text-lg max-w-2xl">
+          Herramientas y tecnologías con las que trabajo en mi día a día,
+          enfocadas en crear software sólido desde la base de datos hasta la
+          interfaz.
+        </p>
+      </div>
 
-        <div class="mb-12 md:mb-16 flex flex-col items-center text-center">
-            <h2 class="text-3xl md:text-4xl font-extrabold text-white mb-4 flex items-center gap-3">
-                <span class="text-primary"><i class="fa-solid fa-layer-group"></i></span>
-                Habilidades Técnicas
-            </h2>
-            <p class="text-slate-400 text-lg max-w-2xl">
-                Herramientas y tecnologías con las que trabajo en mi día a día, enfocadas en crear software sólido desde
-                la base de datos hasta la interfaz.
-            </p>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
-
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+        <div
+          class="bg-surface border border-slate-700/50 rounded-2xl p-6 lg:p-8 hover:border-slate-600 transition-colors"
+        >
+          <h3 class="text-xl font-bold text-white mb-6 flex items-center gap-3">
+            <i class="fa-solid fa-server text-primary"></i> Backend & Lógica
+          </h3>
+          <div class="grid grid-cols-2 gap-3 lg:gap-4">
             <div
-                class="bg-surface border border-slate-700/50 rounded-2xl p-6 lg:p-8 hover:border-slate-600 transition-colors">
-                <h3 class="text-xl font-bold text-white mb-6 flex items-center gap-3">
-                    <i class="fa-solid fa-server text-primary"></i> Backend & Lógica
-                </h3>
-                <div class="grid grid-cols-2 gap-3 lg:gap-4">
-                    <div
-                        class="flex items-center gap-3 bg-background border border-slate-700/50 rounded-xl p-3 hover:border-primary/50 hover:text-primary transition-all duration-300 cursor-default group">
-                        <i
-                            class="fa-brands fa-java text-xl text-slate-400 group-hover:text-primary transition-colors"></i>
-                        <span
-                            class="text-sm font-medium text-slate-300 group-hover:text-white transition-colors">Java</span>
-                    </div>
-                    <div
-                        class="flex items-center gap-3 bg-background border border-slate-700/50 rounded-xl p-3 hover:border-primary/50 hover:text-primary transition-all duration-300 cursor-default group">
-                        <i
-                            class="fa-brands fa-envira text-xl text-slate-400 group-hover:text-primary transition-colors"></i>
-                        <span class="text-sm font-medium text-slate-300 group-hover:text-white transition-colors">Spring
-                            Boot</span>
-                    </div>
-                    <div
-                        class="flex items-center gap-3 bg-background border border-slate-700/50 rounded-xl p-3 hover:border-yellow-500/50 hover:text-yellow-500 transition-all duration-300 cursor-default group">
-                        <i
-                            class="fa-brands fa-python text-xl text-slate-400 group-hover:text-yellow-500 transition-colors"></i>
-                        <span
-                            class="text-sm font-medium text-slate-300 group-hover:text-white transition-colors">Python</span>
-                    </div>
-                    <div
-                        class="flex items-center gap-3 bg-background border border-slate-700/50 rounded-xl p-3 hover:border-green-500/50 hover:text-green-400 transition-all duration-300 cursor-default group">
-                        <i
-                            class="fa-brands fa-node-js text-xl text-slate-400 group-hover:text-green-400 transition-colors"></i>
-                        <span
-                            class="text-sm font-medium text-slate-300 group-hover:text-white transition-colors">Node.js</span>
-                    </div>
-
-                    <div
-                        class="flex items-center gap-3 bg-background border border-slate-700/50 rounded-xl p-3 hover:border-green-500/50 hover:text-green-400 transition-all duration-300 cursor-default group">
-                        <i
-                            class="fa-brands fa-node-js text-xl text-slate-400 group-hover:text-green-400 transition-colors"></i>
-                        <span
-                            class="text-sm font-medium text-slate-300 group-hover:text-white transition-colors">Express.js</span>
-                    </div>
-
-                    <div
-                        class="flex items-center gap-3 bg-background border border-slate-700/50 rounded-xl p-3 hover:border-green-500/50 hover:text-green-400 transition-all duration-300 cursor-default group">
-                        <i
-                            class="fa-brands fa-kotlin text-xl text-slate-400 group-hover:text-green-400 transition-colors"></i>
-                        <span
-                            class="text-sm font-medium text-slate-300 group-hover:text-white transition-colors">Kotlin</span>
-                    </div>
-                </div>
+              class="flex items-center gap-3 bg-background border border-slate-700/50 rounded-xl p-3 hover:border-primary/50 hover:text-primary transition-all duration-300 cursor-default group"
+            >
+              <i
+                class="fa-brands fa-java text-xl text-slate-400 group-hover:text-primary transition-colors"
+              ></i>
+              <span
+                class="text-sm font-medium text-slate-300 group-hover:text-white transition-colors"
+                >Java</span
+              >
+            </div>
+            <div
+              class="flex items-center gap-3 bg-background border border-slate-700/50 rounded-xl p-3 hover:border-primary/50 hover:text-primary transition-all duration-300 cursor-default group"
+            >
+              <i
+                class="fa-brands fa-envira text-xl text-slate-400 group-hover:text-primary transition-colors"
+              ></i>
+              <span
+                class="text-sm font-medium text-slate-300 group-hover:text-white transition-colors"
+                >Spring Boot</span
+              >
+            </div>
+            <div
+              class="flex items-center gap-3 bg-background border border-slate-700/50 rounded-xl p-3 hover:border-yellow-500/50 hover:text-yellow-500 transition-all duration-300 cursor-default group"
+            >
+              <i
+                class="fa-brands fa-python text-xl text-slate-400 group-hover:text-yellow-500 transition-colors"
+              ></i>
+              <span
+                class="text-sm font-medium text-slate-300 group-hover:text-white transition-colors"
+                >Python</span
+              >
+            </div>
+            <div
+              class="flex items-center gap-3 bg-background border border-slate-700/50 rounded-xl p-3 hover:border-green-500/50 hover:text-green-400 transition-all duration-300 cursor-default group"
+            >
+              <i
+                class="fa-brands fa-node-js text-xl text-slate-400 group-hover:text-green-400 transition-colors"
+              ></i>
+              <span
+                class="text-sm font-medium text-slate-300 group-hover:text-white transition-colors"
+                >Node.js</span
+              >
             </div>
 
             <div
-                class="bg-surface border border-slate-700/50 rounded-2xl p-6 lg:p-8 hover:border-slate-600 transition-colors">
-                <h3 class="text-xl font-bold text-white mb-6 flex items-center gap-3">
-                    <i class="fa-solid fa-database text-blue-400"></i> Bases de Datos
-                </h3>
-                <div class="grid grid-cols-2 gap-3 lg:gap-4">
-                    <div
-                        class="flex items-center gap-3 bg-background border border-slate-700/50 rounded-xl p-3 hover:border-blue-400/50 hover:text-blue-400 transition-all duration-300 cursor-default group">
-                        <i
-                            class="fa-solid fa-database text-xl text-slate-400 group-hover:text-blue-400 transition-colors"></i>
-                        <span
-                            class="text-sm font-medium text-slate-300 group-hover:text-white transition-colors">MySQL</span>
-                    </div>
-                    <div
-                        class="flex items-center gap-3 bg-background border border-slate-700/50 rounded-xl p-3 hover:border-indigo-400/50 hover:text-indigo-400 transition-all duration-300 cursor-default group">
-                        <i
-                            class="fa-solid fa-server text-xl text-slate-400 group-hover:text-indigo-400 transition-colors"></i>
-                        <span
-                            class="text-sm font-medium text-slate-300 group-hover:text-white transition-colors">PostgreSQL</span>
-                    </div>
-                    
-                    <!-- <div
+              class="flex items-center gap-3 bg-background border border-slate-700/50 rounded-xl p-3 hover:border-green-500/50 hover:text-green-400 transition-all duration-300 cursor-default group"
+            >
+              <i
+                class="fa-brands fa-node-js text-xl text-slate-400 group-hover:text-green-400 transition-colors"
+              ></i>
+              <span
+                class="text-sm font-medium text-slate-300 group-hover:text-white transition-colors"
+                >Express.js</span
+              >
+            </div>
+
+            <div
+              class="flex items-center gap-3 bg-background border border-slate-700/50 rounded-xl p-3 hover:border-green-500/50 hover:text-green-400 transition-all duration-300 cursor-default group"
+            >
+              <i
+                class="fa-brands fa-kotlin text-xl text-slate-400 group-hover:text-green-400 transition-colors"
+              ></i>
+              <span
+                class="text-sm font-medium text-slate-300 group-hover:text-white transition-colors"
+                >Kotlin</span
+              >
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="bg-surface border border-slate-700/50 rounded-2xl p-6 lg:p-8 hover:border-slate-600 transition-colors"
+        >
+          <h3 class="text-xl font-bold text-white mb-6 flex items-center gap-3">
+            <i class="fa-solid fa-database text-blue-400"></i> Bases de Datos
+          </h3>
+          <div class="grid grid-cols-2 gap-3 lg:gap-4">
+            <div
+              class="flex items-center gap-3 bg-background border border-slate-700/50 rounded-xl p-3 hover:border-blue-400/50 hover:text-blue-400 transition-all duration-300 cursor-default group"
+            >
+              <i
+                class="fa-solid fa-database text-xl text-slate-400 group-hover:text-blue-400 transition-colors"
+              ></i>
+              <span
+                class="text-sm font-medium text-slate-300 group-hover:text-white transition-colors"
+                >MySQL</span
+              >
+            </div>
+            <div
+              class="flex items-center gap-3 bg-background border border-slate-700/50 rounded-xl p-3 hover:border-indigo-400/50 hover:text-indigo-400 transition-all duration-300 cursor-default group"
+            >
+              <i
+                class="fa-solid fa-server text-xl text-slate-400 group-hover:text-indigo-400 transition-colors"
+              ></i>
+              <span
+                class="text-sm font-medium text-slate-300 group-hover:text-white transition-colors"
+                >PostgreSQL</span
+              >
+            </div>
+
+            <!-- <div
                         class="flex items-center gap-3 bg-background border border-slate-700/50 rounded-xl p-3 hover:border-blue-300/50 hover:text-blue-300 transition-all duration-300 cursor-default group">
                         <i
                             class="fa-solid fa-hard-drive text-xl text-slate-400 group-hover:text-blue-300 transition-colors"></i>
                         <span
                             class="text-sm font-medium text-slate-300 group-hover:text-white transition-colors">SQLite</span>
                     </div> -->
-                    <div
-                        class="flex items-center gap-3 bg-background border border-slate-700/50 rounded-xl p-3 hover:border-green-500/50 hover:text-green-500 transition-all duration-300 cursor-default group">
-                        <i
-                            class="fa-solid fa-leaf text-xl text-slate-400 group-hover:text-green-500 transition-colors"></i>
-                        <span
-                            class="text-sm font-medium text-slate-300 group-hover:text-white transition-colors">MongoDB</span>
-                    </div>
-                </div>
-            </div>
-
             <div
-                class="bg-surface border border-slate-700/50 rounded-2xl p-6 lg:p-8 hover:border-slate-600 transition-colors">
-                <h3 class="text-xl font-bold text-white mb-6 flex items-center gap-3">
-                    <i class="fa-solid fa-desktop text-orange-400"></i> Frontend & UI
-                </h3>
-                <div class="grid grid-cols-2 gap-3 lg:gap-4">
-                    <div
-                        class="flex items-center gap-3 bg-background border border-slate-700/50 rounded-xl p-3 hover:border-orange-500/50 hover:text-orange-500 transition-all duration-300 cursor-default group">
-                        <i
-                            class="fa-brands fa-html5 text-xl text-slate-400 group-hover:text-orange-500 transition-colors"></i>
-                        <span
-                            class="text-sm font-medium text-slate-300 group-hover:text-white transition-colors">HTML5</span>
-                    </div>
-                    <div
-                        class="flex items-center gap-3 bg-background border border-slate-700/50 rounded-xl p-3 hover:border-cyan-400/50 hover:text-cyan-400 transition-all duration-300 cursor-default group">
-                        <i
-                            class="fa-brands fa-css3-alt text-xl text-slate-400 group-hover:text-cyan-400 transition-colors"></i>
-                        <span
-                            class="text-sm font-medium text-slate-300 group-hover:text-white transition-colors">Tailwind
-                            CSS</span>
-                    </div>
-                    <div
-                        class="flex items-center gap-3 bg-background border border-slate-700/50 rounded-xl p-3 hover:border-yellow-400/50 hover:text-yellow-400 transition-all duration-300 cursor-default group">
-                        <i
-                            class="fa-brands fa-js text-xl text-slate-400 group-hover:text-yellow-400 transition-colors"></i>
-                        <span
-                            class="text-sm font-medium text-slate-300 group-hover:text-white transition-colors">JavaScript</span>
-                    </div>
-                    <div
-                        class="flex items-center gap-3 bg-background border border-slate-700/50 rounded-xl p-3 hover:border-purple-500/50 hover:text-purple-500 transition-all duration-300 cursor-default group">
-                        <i
-                            class="fa-brands fa-css3-alt text-xl text-slate-400 group-hover:text-blue-600 transition-colors"></i>
-                        <span class="text-sm font-medium text-slate-300 group-hover:text-white transition-colors">CSS</span>
-                    </div>
-                </div>
+              class="flex items-center gap-3 bg-background border border-slate-700/50 rounded-xl p-3 hover:border-green-500/50 hover:text-green-500 transition-all duration-300 cursor-default group"
+            >
+              <i
+                class="fa-solid fa-leaf text-xl text-slate-400 group-hover:text-green-500 transition-colors"
+              ></i>
+              <span
+                class="text-sm font-medium text-slate-300 group-hover:text-white transition-colors"
+                >MongoDB</span
+              >
             </div>
-
-            <div
-                class="bg-surface border border-slate-700/50 rounded-2xl p-6 lg:p-8 hover:border-slate-600 transition-colors">
-                <h3 class="text-xl font-bold text-white mb-6 flex items-center gap-3">
-                    <i class="fa-solid fa-toolbox text-red-400"></i> Herramientas & Entorno
-                </h3>
-                <div class="grid grid-cols-2 gap-3 lg:gap-4">
-                    <div
-                        class="flex items-center gap-3 bg-background border border-slate-700/50 rounded-xl p-3 hover:border-red-500/50 hover:text-red-500 transition-all duration-300 cursor-default group">
-                        <i
-                            class="fa-brands fa-git-alt text-xl text-slate-400 group-hover:text-red-500 transition-colors"></i>
-                        <span
-                            class="text-sm font-medium text-slate-300 group-hover:text-white transition-colors">Git</span>
-                    </div>
-                    <div
-                        class="flex items-center gap-3 bg-background border border-slate-700/50 rounded-xl p-3 hover:border-white/50 hover:text-white transition-all duration-300 cursor-default group">
-                        <i
-                            class="fa-brands fa-github text-xl text-slate-400 group-hover:text-white transition-colors"></i>
-                        <span
-                            class="text-sm font-medium text-slate-300 group-hover:text-white transition-colors">GitHub</span>
-                    </div>
-                    <div
-                        class="flex items-center gap-3 bg-background border border-slate-700/50 rounded-xl p-3 hover:border-blue-500/50 hover:text-blue-500 transition-all duration-300 cursor-default group">
-                        <i
-                            class="fa-brands fa-docker text-xl text-slate-400 group-hover:text-blue-500 transition-colors"></i>
-                        <span
-                            class="text-sm font-medium text-slate-300 group-hover:text-white transition-colors">Docker</span>
-                    </div>
-                    <div
-                        class="flex items-center gap-3 bg-background border border-slate-700/50 rounded-xl p-3 hover:border-orange-500/50 hover:text-orange-500 transition-all duration-300 cursor-default group">
-                        <i
-                            class="fa-brands fa-wordpress text-xl text-slate-400 group-hover:text-blue-700 transition-colors"></i>
-                        <span class="text-sm font-medium text-slate-300 group-hover:text-white transition-colors">Wordpress</span>
-                    </div>
-                </div>
-            </div>
-
+          </div>
         </div>
+
+        <div
+          class="bg-surface border border-slate-700/50 rounded-2xl p-6 lg:p-8 hover:border-slate-600 transition-colors"
+        >
+          <h3 class="text-xl font-bold text-white mb-6 flex items-center gap-3">
+            <i class="fa-solid fa-desktop text-orange-400"></i> Frontend & UI
+          </h3>
+          <div class="grid grid-cols-2 gap-3 lg:gap-4">
+            <div
+              class="flex items-center gap-3 bg-background border border-slate-700/50 rounded-xl p-3 hover:border-orange-500/50 hover:text-orange-500 transition-all duration-300 cursor-default group"
+            >
+              <i
+                class="fa-brands fa-html5 text-xl text-slate-400 group-hover:text-orange-500 transition-colors"
+              ></i>
+              <span
+                class="text-sm font-medium text-slate-300 group-hover:text-white transition-colors"
+                >HTML5</span
+              >
+            </div>
+            <div
+              class="flex items-center gap-3 bg-background border border-slate-700/50 rounded-xl p-3 hover:border-cyan-400/50 hover:text-cyan-400 transition-all duration-300 cursor-default group"
+            >
+              <i
+                class="fa-brands fa-css3-alt text-xl text-slate-400 group-hover:text-cyan-400 transition-colors"
+              ></i>
+              <span
+                class="text-sm font-medium text-slate-300 group-hover:text-white transition-colors"
+                >Tailwind CSS</span
+              >
+            </div>
+            <div
+              class="flex items-center gap-3 bg-background border border-slate-700/50 rounded-xl p-3 hover:border-yellow-400/50 hover:text-yellow-400 transition-all duration-300 cursor-default group"
+            >
+              <i
+                class="fa-brands fa-js text-xl text-slate-400 group-hover:text-yellow-400 transition-colors"
+              ></i>
+              <span
+                class="text-sm font-medium text-slate-300 group-hover:text-white transition-colors"
+                >JavaScript</span
+              >
+            </div>
+            <div
+              class="flex items-center gap-3 bg-background border border-slate-700/50 rounded-xl p-3 hover:border-purple-500/50 hover:text-purple-500 transition-all duration-300 cursor-default group"
+            >
+              <i
+                class="fa-brands fa-css3-alt text-xl text-slate-400 group-hover:text-blue-600 transition-colors"
+              ></i>
+              <span
+                class="text-sm font-medium text-slate-300 group-hover:text-white transition-colors"
+                >CSS</span
+              >
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="bg-surface border border-slate-700/50 rounded-2xl p-6 lg:p-8 hover:border-slate-600 transition-colors"
+        >
+          <h3 class="text-xl font-bold text-white mb-6 flex items-center gap-3">
+            <i class="fa-solid fa-toolbox text-red-400"></i> Herramientas &
+            Entorno
+          </h3>
+          <div class="grid grid-cols-2 gap-3 lg:gap-4">
+            <div
+              class="flex items-center gap-3 bg-background border border-slate-700/50 rounded-xl p-3 hover:border-red-500/50 hover:text-red-500 transition-all duration-300 cursor-default group"
+            >
+              <i
+                class="fa-brands fa-git-alt text-xl text-slate-400 group-hover:text-red-500 transition-colors"
+              ></i>
+              <span
+                class="text-sm font-medium text-slate-300 group-hover:text-white transition-colors"
+                >Git</span
+              >
+            </div>
+            <div
+              class="flex items-center gap-3 bg-background border border-slate-700/50 rounded-xl p-3 hover:border-white/50 hover:text-white transition-all duration-300 cursor-default group"
+            >
+              <i
+                class="fa-brands fa-github text-xl text-slate-400 group-hover:text-white transition-colors"
+              ></i>
+              <span
+                class="text-sm font-medium text-slate-300 group-hover:text-white transition-colors"
+                >GitHub</span
+              >
+            </div>
+            <div
+              class="flex items-center gap-3 bg-background border border-slate-700/50 rounded-xl p-3 hover:border-blue-500/50 hover:text-blue-500 transition-all duration-300 cursor-default group"
+            >
+              <i
+                class="fa-brands fa-docker text-xl text-slate-400 group-hover:text-blue-500 transition-colors"
+              ></i>
+              <span
+                class="text-sm font-medium text-slate-300 group-hover:text-white transition-colors"
+                >Docker</span
+              >
+            </div>
+            <div
+              class="flex items-center gap-3 bg-background border border-slate-700/50 rounded-xl p-3 hover:border-orange-500/50 hover:text-orange-500 transition-all duration-300 cursor-default group"
+            >
+              <i
+                class="fa-brands fa-wordpress text-xl text-slate-400 group-hover:text-blue-700 transition-colors"
+              ></i>
+              <span
+                class="text-sm font-medium text-slate-300 group-hover:text-white transition-colors"
+                >Wordpress</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <section id="sobre-mi" class="w-full max-w-7xl mx-auto px-6 py-24">
+      <div class="flex flex-col lg:flex-row items-center gap-16">
+        <div class="w-full lg:w-1/2 flex flex-col gap-6">
+          <div>
+            <h2
+              class="text-3xl md:text-4xl font-extrabold text-white mb-4 flex items-center gap-3"
+            >
+              <span class="text-primary"
+                ><i class="fa-solid fa-user-astronaut"></i
+              ></span>
+              Sobre mí
+            </h2>
+            <div class="h-1 w-20 bg-primary rounded-full mb-6"></div>
+          </div>
 
-        <div class="flex flex-col lg:flex-row items-center gap-16">
+          <div class="space-y-4 text-slate-400 text-lg leading-relaxed">
+            <p>
+              ¡Hola! Soy Fran. Mi fascinación por la tecnología empezó
+              destripando ordenadores viejos y ha evolucionado hasta convertirme
+              en estudiante de
+              <strong>Desarrollo de Aplicaciones Multiplataforma (DAM)</strong>.
+            </p>
+            <p>
+              Me especializo en el lado oscuro de la fuerza: el
+              <strong class="text-white">Backend</strong>. Disfruto construyendo
+              la lógica de negocio, diseñando bases de datos eficientes y
+              creando APIs robustas que hagan que todo funcione sin problemas
+              por detrás.
+            </p>
+            <p>
+              Fuera del código, me considero una persona curiosa, autodidacta y
+              siempre dispuesta a echar un cable a mis compañeros. Mi objetivo
+              actual es encontrar mi primera oportunidad profesional donde pueda
+              seguir creciendo, absorber conocimiento como una esponja y aportar
+              mi granito de arena al equipo.
+            </p>
+          </div>
 
-            <div class="w-full lg:w-1/2 flex flex-col gap-6">
-                <div>
-                    <h2 class="text-3xl md:text-4xl font-extrabold text-white mb-4 flex items-center gap-3">
-                        <span class="text-primary"><i class="fa-solid fa-user-astronaut"></i></span>
-                        Sobre mí
-                    </h2>
-                    <div class="h-1 w-20 bg-primary rounded-full mb-6"></div>
-                </div>
-
-                <div class="space-y-4 text-slate-400 text-lg leading-relaxed">
-                    <p>
-                        ¡Hola! Soy Fran. Mi fascinación por la tecnología empezó destripando ordenadores viejos y ha
-                        evolucionado hasta convertirme en estudiante de <strong>Desarrollo de Aplicaciones
-                            Multiplataforma (DAM)</strong>.
-                    </p>
-                    <p>
-                        Me especializo en el lado oscuro de la fuerza: el <strong class="text-white">Backend</strong>.
-                        Disfruto construyendo la lógica de negocio, diseñando bases de datos eficientes y creando APIs
-                        robustas que hagan que todo funcione sin problemas por detrás.
-                    </p>
-                    <p>
-                        Fuera del código, me considero una persona curiosa, autodidacta y siempre dispuesta a echar un
-                        cable a mis compañeros. Mi objetivo actual es encontrar mi primera oportunidad profesional donde
-                        pueda seguir creciendo, absorber conocimiento como una esponja y aportar mi granito de arena al
-                        equipo.
-                    </p>
-                </div>
-
-
-                <div class="mt-4">
-                    <a href="CV  def Fran Rebollo .pdf" target="_blank"
-                        class="inline-flex items-center gap-3 bg-surface border border-slate-700 hover:border-primary/50 text-white px-6 py-3 rounded-xl font-medium transition-all group">
-                        <i
-                            class="fa-solid fa-download text-primary group-hover:-translate-y-1 transition-transform"></i>
-                        Descargar Currículum
-                    </a>
-                </div> 
-
-
-            </div>
-
-            <div class="w-full lg:w-1/2">
-                <div
-                    class="bg-[#0d1117] rounded-xl border border-slate-700/50 shadow-2xl overflow-hidden font-mono text-sm md:text-base">
-                    <div class="bg-surface border-b border-slate-700/50 px-4 py-3 flex items-center gap-2">
-                        <div class="w-3 h-3 rounded-full bg-red-500"></div>
-                        <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
-                        <div class="w-3 h-3 rounded-full bg-green-500"></div>
-                        <div class="ml-4 text-slate-400 text-xs font-sans">fran_rebollo.json</div>
-                    </div>
-
-                    <div class="p-6 text-slate-300 overflow-x-auto">
-                        <p><span class="text-purple-400">const</span> <span class="text-blue-400">perfil</span> <span
-                                class="text-purple-400">=</span> {</p>
-                        <div class="pl-6">
-                            <p><span class="text-cyan-300">"nombre"</span>: <span class="text-green-400">"Fran
-                                    Rebollo"</span>,</p>
-                            <p><span class="text-cyan-300">"rol"</span>: <span class="text-green-400">"Backend
-                                    Developer"</span>,</p>
-                            <p><span class="text-cyan-300">"estudios"</span>: <span class="text-green-400">"CFGS
-                                    DAM"</span>,</p>
-                            <p><span class="text-cyan-300">"ubicacion"</span>: <span
-                                    class="text-green-400">"Málaga"</span>,</p>
-                            <p><span class="text-cyan-300">"hobbies"</span>: [</p>
-                            <div class="pl-6 text-green-400">
-                                <p>"Escribir código limpio",</p>
-                                <p>"Automatizar tareas repetitivas",</p>
-                                <p>"Viajar y conocer culturas",</p>
-                                <p>"Aprender nuevas tecnologías"</p>
-                            </div>
-                            <p>]</p>
-                            <!-- <p><span class="text-cyan-300">"cafeEnSangre"</span>: <span
-                                    class="text-orange-400">99.9</span></p> -->
-                        </div>
-                        <p>}</p>
-                    </div>
-                </div>
-            </div>
-
+          <div class="mt-4">
+            <a
+              href="CV  def Fran Rebollo .pdf"
+              target="_blank"
+              class="inline-flex items-center gap-3 bg-surface border border-slate-700 hover:border-primary/50 text-white px-6 py-3 rounded-xl font-medium transition-all group"
+            >
+              <i
+                class="fa-solid fa-download text-primary group-hover:-translate-y-1 transition-transform"
+              ></i>
+              Descargar Currículum
+            </a>
+          </div>
         </div>
+
+        <div class="w-full lg:w-1/2">
+          <div
+            class="bg-[#0d1117] rounded-xl border border-slate-700/50 shadow-2xl overflow-hidden font-mono text-sm md:text-base"
+          >
+            <div
+              class="bg-surface border-b border-slate-700/50 px-4 py-3 flex items-center gap-2"
+            >
+              <div class="w-3 h-3 rounded-full bg-red-500"></div>
+              <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+              <div class="w-3 h-3 rounded-full bg-green-500"></div>
+              <div class="ml-4 text-slate-400 text-xs font-sans">
+                fran_rebollo.json
+              </div>
+            </div>
+
+            <div class="p-6 text-slate-300 overflow-x-auto">
+              <p>
+                <span class="text-purple-400">const</span>
+                <span class="text-blue-400">perfil</span>
+                <span class="text-purple-400">=</span> {
+              </p>
+              <div class="pl-6">
+                <p>
+                  <span class="text-cyan-300">"nombre"</span>:
+                  <span class="text-green-400">"Fran Rebollo"</span>,
+                </p>
+                <p>
+                  <span class="text-cyan-300">"rol"</span>:
+                  <span class="text-green-400">"Backend Developer"</span>,
+                </p>
+                <p>
+                  <span class="text-cyan-300">"estudios"</span>:
+                  <span class="text-green-400">"CFGS DAM"</span>,
+                </p>
+                <p>
+                  <span class="text-cyan-300">"ubicacion"</span>:
+                  <span class="text-green-400">"Málaga"</span>,
+                </p>
+                <p><span class="text-cyan-300">"hobbies"</span>: [</p>
+                <div class="pl-6 text-green-400">
+                  <p>"Escribir código limpio",</p>
+                  <p>"Automatizar tareas repetitivas",</p>
+                  <p>"Viajar y conocer culturas",</p>
+                  <p>"Aprender nuevas tecnologías"</p>
+                </div>
+                <p>]</p>
+                <!-- <p><span class="text-cyan-300">"cafeEnSangre"</span>: <span
+                                    class="text-orange-400">99.9</span></p> -->
+              </div>
+              <p>}</p>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
-
-
 
     <!-- SECCION DE FORMULARIO DE CONTACTO -->
 
-
     <section id="contacto" class="w-full max-w-7xl mx-auto px-6 py-24">
+      <div class="mb-12 md:mb-16 flex flex-col items-center text-center">
+        <h2
+          class="text-3xl md:text-4xl font-extrabold text-white mb-4 flex items-center gap-3"
+        >
+          <span class="text-primary"
+            ><i class="fa-solid fa-paper-plane"></i
+          ></span>
+          Ponte en Contacto
+        </h2>
+        <p class="text-slate-400 text-lg max-w-2xl">
+          ¿Tienes una oferta de trabajo, un proyecto en mente o simplemente
+          quieres saludar? Estaré encantado de hablar contigo.
+        </p>
+      </div>
 
-        <div class="mb-12 md:mb-16 flex flex-col items-center text-center">
-            <h2 class="text-3xl md:text-4xl font-extrabold text-white mb-4 flex items-center gap-3">
-                <span class="text-primary"><i class="fa-solid fa-paper-plane"></i></span>
-                Ponte en Contacto
-            </h2>
-            <p class="text-slate-400 text-lg max-w-2xl">
-                ¿Tienes una oferta de trabajo, un proyecto en mente o simplemente quieres saludar? Estaré encantado de
-                hablar contigo.
-            </p>
-        </div>
+      <div class="flex flex-col lg:flex-row gap-12 lg:gap-16">
+        <div class="w-full lg:w-5/12 flex flex-col gap-8">
+          <div
+            class="bg-surface border border-slate-700/50 rounded-2xl p-8 hover:border-slate-600 transition-colors h-full flex flex-col justify-center gap-8"
+          >
+            <div class="flex items-start gap-4">
+              <div class="bg-primary/10 p-4 rounded-xl text-primary text-xl">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div>
+                <h4 class="text-white font-bold text-lg mb-1">Email</h4>
+                <a
+                  href="mailto:info.franrg@gmail.com"
+                  class="text-slate-400 hover:text-primary transition-colors"
+                >
+                  info.franrg@gmail.com
+                </a>
+              </div>
+            </div>
 
-        <div class="flex flex-col lg:flex-row gap-12 lg:gap-16">
+            <div class="flex items-start gap-4">
+              <div class="bg-primary/10 p-4 rounded-xl text-primary text-xl">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div>
+                <h4 class="text-white font-bold text-lg mb-1">Ubicación</h4>
+                <p class="text-slate-400">
+                  Málaga <span class="text-sm"></span>
+                </p>
+              </div>
+            </div>
 
-            <div class="w-full lg:w-5/12 flex flex-col gap-8">
-
-                <div
-                    class="bg-surface border border-slate-700/50 rounded-2xl p-8 hover:border-slate-600 transition-colors h-full flex flex-col justify-center gap-8">
-
-                    <div class="flex items-start gap-4">
-                        <div class="bg-primary/10 p-4 rounded-xl text-primary text-xl">
-                            <i class="fa-solid fa-envelope"></i>
-                        </div>
-                        <div>
-                            <h4 class="text-white font-bold text-lg mb-1">Email</h4>
-                            <a href="mailto:info.franrg@gmail.com"
-                                class="text-slate-400 hover:text-primary transition-colors">
-                                info.franrg@gmail.com
-                            </a>
-                        </div>
-                    </div>
-
-                    <div class="flex items-start gap-4">
-                        <div class="bg-primary/10 p-4 rounded-xl text-primary text-xl">
-                            <i class="fa-solid fa-location-dot"></i>
-                        </div>
-                        <div>
-                            <h4 class="text-white font-bold text-lg mb-1">Ubicación</h4>
-                            <p class="text-slate-400">
-                                Málaga <span class="text-sm"></span>
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="flex items-start gap-4">
-                        <div class="bg-primary/10 p-4 rounded-xl text-primary text-xl">
-                            <i class="fa-solid fa-hashtag"></i>
-                        </div>
-                        <div>
-                            <h4 class="text-white font-bold text-lg mb-2">Redes Sociales</h4>
-                            <div class="flex gap-4">
-                                <a href="https://www.linkedin.com/in/francisco-rebollo-gonzalez/"
-                                    class="bg-background border border-slate-700 hover:border-white text-slate-400 hover:text-white w-10 h-10 rounded-lg flex items-center justify-center transition-all" target="_blank">
-                                    <i class="fa-brands fa-linkedin-in"></i>
-                                </a>
-                                <a href="https://github.com/franrg19"
-                                    class="bg-background border border-slate-700 hover:border-white text-slate-400 hover:text-white w-10 h-10 rounded-lg flex items-center justify-center transition-all" target="_blank">
-                                    <i class="fa-brands fa-github"></i>
-                                </a>
-                                <!-- <a href="#"
+            <div class="flex items-start gap-4">
+              <div class="bg-primary/10 p-4 rounded-xl text-primary text-xl">
+                <i class="fa-solid fa-hashtag"></i>
+              </div>
+              <div>
+                <h4 class="text-white font-bold text-lg mb-2">
+                  Redes Sociales
+                </h4>
+                <div class="flex gap-4">
+                  <a
+                    href="https://www.linkedin.com/in/francisco-rebollo-gonzalez/"
+                    class="bg-background border border-slate-700 hover:border-white text-slate-400 hover:text-white w-10 h-10 rounded-lg flex items-center justify-center transition-all"
+                    target="_blank"
+                  >
+                    <i class="fa-brands fa-linkedin-in"></i>
+                  </a>
+                  <a
+                    href="https://github.com/franrg19"
+                    class="bg-background border border-slate-700 hover:border-white text-slate-400 hover:text-white w-10 h-10 rounded-lg flex items-center justify-center transition-all"
+                    target="_blank"
+                  >
+                    <i class="fa-brands fa-github"></i>
+                  </a>
+                  <!-- <a href="#"
                                     class="bg-background border border-slate-700 hover:border-white text-slate-400 hover:text-white w-10 h-10 rounded-lg flex items-center justify-center transition-all">
                                     <i class="fa-brands fa-discord"></i>
                                 </a> -->
-                            </div>
-                        </div>
-                    </div>
-
                 </div>
+              </div>
             </div>
-
-            <div class="w-full lg:w-7/12">
-                <form action="https://formspree.io/f/xgolgdnb" method="POST"
-                    class="bg-surface border border-slate-700/50 rounded-2xl p-8 flex flex-col gap-6">
-
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                        <div class="flex flex-col gap-2">
-                            <label for="nombre" class="text-sm font-medium text-slate-300">Tu Nombre</label>
-                            <input type="text" id="nombre" name="nombre" placeholder="Ej: John Doe" required
-                                class="w-full px-4 py-3 bg-background border border-slate-700 rounded-xl text-white placeholder:text-slate-600 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all">
-                        </div>
-                        <div class="flex flex-col gap-2">
-                            <label for="email" class="text-sm font-medium text-slate-300">Tu Email</label>
-                            <input type="email" id="email" name="email" placeholder="Ej: john@empresa.com" required
-                                class="w-full px-4 py-3 bg-background border border-slate-700 rounded-xl text-white placeholder:text-slate-600 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all">
-                        </div>
-                    </div>
-
-                    <div class="flex flex-col gap-2">
-                        <label for="asunto" class="text-sm font-medium text-slate-300">Asunto</label>
-                        <input type="text" id="asunto" name="asunto" placeholder="¿En qué te puedo ayudar?" required
-                            class="w-full px-4 py-3 bg-background border border-slate-700 rounded-xl text-white placeholder:text-slate-600 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all">
-                    </div>
-
-                    <div class="flex flex-col gap-2">
-                        <label for="mensaje" class="text-sm font-medium text-slate-300">Mensaje</label>
-                        <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe los detalles aquí..."
-                            required
-                            class="w-full px-4 py-3 bg-background border border-slate-700 rounded-xl text-white placeholder:text-slate-600 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all resize-none"></textarea>
-                    </div>
-
-                    <button type="submit"
-                        class="w-full mt-2 bg-primary hover:bg-blue-600 text-white font-bold py-3.5 px-6 rounded-xl transition-all flex items-center justify-center gap-2 group shadow-[0_0_20px_rgba(29,139,248,0.3)]">
-                        Enviar Mensaje
-                        <i
-                            class="fa-solid fa-paper-plane group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform"></i>
-                    </button>
-
-                </form>
-            </div>
-
+          </div>
         </div>
+
+        <div class="w-full lg:w-7/12">
+          <form
+            action="https://formspree.io/f/xgolgdnb"
+            method="POST"
+            class="bg-surface border border-slate-700/50 rounded-2xl p-8 flex flex-col gap-6"
+          >
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div class="flex flex-col gap-2">
+                <label for="nombre" class="text-sm font-medium text-slate-300"
+                  >Tu Nombre</label
+                >
+                <input
+                  type="text"
+                  id="nombre"
+                  name="nombre"
+                  placeholder="Ej: John Doe"
+                  required
+                  class="w-full px-4 py-3 bg-background border border-slate-700 rounded-xl text-white placeholder:text-slate-600 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all"
+                />
+              </div>
+              <div class="flex flex-col gap-2">
+                <label for="email" class="text-sm font-medium text-slate-300"
+                  >Tu Email</label
+                >
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Ej: john@empresa.com"
+                  required
+                  class="w-full px-4 py-3 bg-background border border-slate-700 rounded-xl text-white placeholder:text-slate-600 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all"
+                />
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-2">
+              <label for="asunto" class="text-sm font-medium text-slate-300"
+                >Asunto</label
+              >
+              <input
+                type="text"
+                id="asunto"
+                name="asunto"
+                placeholder="¿En qué te puedo ayudar?"
+                required
+                class="w-full px-4 py-3 bg-background border border-slate-700 rounded-xl text-white placeholder:text-slate-600 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all"
+              />
+            </div>
+
+            <div class="flex flex-col gap-2">
+              <label for="mensaje" class="text-sm font-medium text-slate-300"
+                >Mensaje</label
+              >
+              <textarea
+                id="mensaje"
+                name="mensaje"
+                rows="5"
+                placeholder="Escribe los detalles aquí..."
+                required
+                class="w-full px-4 py-3 bg-background border border-slate-700 rounded-xl text-white placeholder:text-slate-600 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all resize-none"
+              ></textarea>
+            </div>
+
+            <button
+              type="submit"
+              class="w-full mt-2 bg-primary hover:bg-blue-600 text-white font-bold py-3.5 px-6 rounded-xl transition-all flex items-center justify-center gap-2 group shadow-[0_0_20px_rgba(29,139,248,0.3)]"
+            >
+              Enviar Mensaje
+              <i
+                class="fa-solid fa-paper-plane group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform"
+              ></i>
+            </button>
+          </form>
+        </div>
+      </div>
     </section>
 
     <footer class="border-t border-slate-800 mt-auto">
-        <div class="max-w-7xl mx-auto px-6 py-8 flex flex-col md:flex-row justify-between items-center gap-6">
-            <div class="flex items-center gap-2 text-white font-bold">
-                <div class="bg-primary/20 text-primary p-1 rounded">
-                    <i class="fa-solid fa-terminal text-xs"></i>
-                </div>
-                Fran Rebollo
-            </div>
-            <div class="text-sm text-slate-500">
-                © 2026 Fran Rebollo. Hecho con <span class="text-red-500">❤</span> para el desarrollo.
-            </div>
+      <div
+        class="max-w-7xl mx-auto px-6 py-8 flex flex-col md:flex-row justify-between items-center gap-6"
+      >
+        <div class="flex items-center gap-2 text-white font-bold">
+          <div class="bg-primary/20 text-primary p-1 rounded">
+            <i class="fa-solid fa-terminal text-xs"></i>
+          </div>
+          Fran Rebollo
         </div>
+        <div class="text-sm text-slate-500">
+          © 2026 Fran Rebollo. Hecho con
+          <span class="text-red-500">❤</span> para el desarrollo.
+        </div>
+      </div>
     </footer>
-</body>
-
+  </body>
 </html>
