@@ -1,0 +1,8 @@
+{
+  "name": "mi-portfolio-fran",
+  "private": true,
+  "scripts": {
+    "build": "npx --yes tailwindcss@3.4.17 -i src/input.css -o styles.css --minify",
+    "watch": "npx --yes tailwindcss@3.4.17 -i src/input.css -o styles.css --watch"
+  }
+}
